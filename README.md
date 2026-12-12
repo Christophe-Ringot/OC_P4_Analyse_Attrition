@@ -194,8 +194,8 @@ Les données sont incluses dans le dépôt et aucun GPU n'est nécessaire.
 ### 1. Cloner le dépôt
 
 ```bash
-git clone https://github.com/Christophe-Ringot/projet_04_OC.git
-cd projet_04_OC
+git clone https://github.com/Christophe-Ringot/OC_P4_Analyse_Attrition.git
+cd OC_P4_Analyse_Attrition
 ```
 
 ### 2. Installer les dépendances
